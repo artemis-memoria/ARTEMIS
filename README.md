@@ -20,4 +20,6 @@ Get-FileHash .\ARTEMIS-Instalador.zip
 
 Precisa de Windows 11 ou Windows 10 de 64 bits, e do Claude Code ou do Codex instalado com a sua conta.
 
+© 2026 Alexandre Luiz Serra de Pádua, criador da ARTEMIS. Todos os direitos reservados.
+
 Os componentes de terceiros e as licenças deles estão no arquivo `LICENCAS-DE-TERCEIROS.txt`, dentro do instalador.
