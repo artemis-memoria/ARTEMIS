@@ -2,7 +2,7 @@
 
 A memória que as suas IAs dividem. Programa para Windows que guarda o andamento dos seus projetos e faz o Claude Code, o Codex e o Antigravity continuarem de onde o outro parou.
 
-**Este repositório tem só os instaladores.** O código não é aberto.
+**Este repositório tem só os instaladores.** O código não é aberto. Por enquanto, é gratuito para baixar e usar; não é permitido modificar nem redistribuir.
 
 ## Baixar
 
